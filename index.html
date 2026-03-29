@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title> Suyash Portfolio </title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,700;12..96,800&family=DM+Mono:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div id="cur"></div>
+<div id="cur-trail"></div>
+<nav>
+  <a href="#" class="nav-logo">Suyash<span>.</span>folio</a>
+  <ul class="nav-links">
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Work</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a href="#contact" class="nav-cta">Hire me</a>
+</nav>
+
+<section id="hero">
+  <div class="wrap">
+    <div class="hero-inner">
+
+      <div>
+        <div class="hero-badge reveal">
+          <span class="bdot"></span>
+          Open to Work
+        </div>
+        <h1 class="reveal">
+        Built to work <br>
+          <span class="l2">Not just </span>
+          <span class="l3">to show</span>
+        </h1>
+        <p class="hero-sub reveal" >
+          I build stuff for the web — from backend logic to frontend experiences.
+          I care about good design and making things that people genuinely enjoy using.
+          Always experimenting, always improving.
+        </p>
+        <div class="hero-btns reveal" style="transition-delay:.24s">
+          <a href="#projects" class="btn-glow">Explore my work</a>
+          <a href="#contact" class="btn-out">Let’s work together</a>
+        </div>
+      </div>
+
+      <div class="hero-card reveal" >
+        <div class="hc-top">
+          <div class="hc-dots">
+            <div class="hc-d"></div>
+            <div class="hc-d"></div>
+            <div class="hc-d"></div>
+          </div>
+          <span class="hc-f">app/api/hello.world</span>
+        </div>
+        <div class="cl"><span class="cm">// Building something awesome</span></div>
+        <div class="cl"><span class="kw">import</span><br><span class="fn">org.springframework.boot.SpringApplication;</span> <span class="kw">from</span> <span class="str">'@Suyash/core'</span></div>
+        <div class="cl">&nbsp;</div>
+        <div class="cl"><span class="kw">@RestController</span> </div>
+        <div class="cl">&nbsp;&nbsp;<span class="fn">public class helloworld {</span></div>
+        <div class="cl">&nbsp;&nbsp;<span class="fn">@GetMapping("/")</span></div>
+           <div class="cl">&nbsp;&nbsp;<span class="str"> public String hello(){</span></div>
+        <div class="cl">&nbsp;&nbsp;<span clasSay hello s="fn"> return "Hello World From Suyash";</span></div>
+         <div class="cl">&nbsp;&nbsp;<span class="str"> }</span></div>
+          <div class="cl">&nbsp;&nbsp;<span class="str"> }</span></div>
+        <div class="cl">&nbsp;</div>
+        <div class="cl"><span class="fn">Skill</span>.<span class="fn">learn("Spring");</span><span class="hc-blink"></span></div>
+        <div class="hc-chips">
+          <span class="chip cp">JAVA</span>
+          <span class="chip cg">Node.js</span>
+          <span class="chip cb">Spring Boot</span>
+          <span class="chip cy">MongoDB</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <div class="slabel reveal">Dev Stack</div>
+    <h2 class="reveal" style="transition-delay:.08s">My <span>tech stack</span> &amp; powers</h2>
+
+
+    <div class="bento reveal">
+
+      <div class="bc wide" onmousemove="handleCardGlow(event, this)">
+        <div class="bc-icon">
+          <svg width="64" height="64" viewBox="0 0 24 24" fill="none">
+            <path d="M8 6L3 12L8 18" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+             <path d="M16 6L21 12L16 18" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+        <div class="bc-title">Frontend Engineering</div>
+        <div class="bc-desc">Pixel-perfect UIs that feel alive., JavaScript — shipped to millions of users.</div>
+        <div class="bc-grid">
+          <div class="bc-stat"><div class="bc-n">1+</div><div class="bc-l">Components built</div></div>
+          <!-- <div class="bc-stat"><div class="bc-n">99%</div><div class="bc-l">Lighthouse score</div></div> -->
+        </div>
+        <div class="bc-tags">
+          <span class="bt">JavaScript</span>
+          <span class="bt">HTML </span>
+          <span class="bt">CSS </span>
+        </div>
+      </div>
+
+     
+      <div class="bc" onmousemove="handleCardGlow(event, this)">
+        <div class="bc-icon"><svg width="64" height="64" viewBox="0 0 24 24" fill="none">
+          <rect x="3" y="10" width="4" height="10" rx="2" fill="currentColor"/>
+          <rect x="10" y="4" width="4" height="16" rx="2" fill="currentColor"/>
+          <rect x="17" y="8" width="4" height="12" rx="2" fill="currentColor"/>
+        </svg>
+      </div>
+        <div class="bc-title">Weekly activity</div>
+        <div class="bc-desc">Commits this week</div>
+        <div class="abars" id="actBars"></div>
+      </div>
+
+      
+      <div class="bc" onmousemove="handleCardGlow(event, this)">
+        <div class="bc-icon">🛠️</div>
+        <div class="bc-title">Backend &amp; APIs</div>
+        <div class="bc-desc">Scalable REST &amp; GraphQL APIs, microservices, real-time WebSockets.</div>
+        <div class="bc-tags">
+          <span class="bt">Node.js</span><span class="bt">JAVA</span>
+          <span class="bt">SPRING</span><span class="bt">REST API</span>
+        </div>
+      </div>
+
+      <div class="bc" onmousemove="handleCardGlow(event, this)">
+        <div class="bc-icon">🗄️</div>
+        <div class="bc-title">Data &amp; Storage</div>
+        <div class="bc-desc">Schema design, query optimisation, caching at scale.</div>
+        <div class="bc-tags">
+          <span class="bt">MongoDB</span>
+        </div>
+      </div>
+
+      <div class="bc" onmousemove="handleCardGlow(event, this)">
+        <div class="bc-icon">☁️</div>
+        <div class="bc-title">Cloud &amp; DevOps</div>
+        <div class="bc-desc">CI/CD, Docker, Kubernetes, AWS — zero-downtime deploys.</div>
+        <div class="bc-tags">
+          <span class="bt">AWS</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <div class="slabel reveal">Who I am</div>
+    <h2 class="reveal" style="transition-delay:.08s">A developer who <span>gives a damn</span></h2>
+
+    <div class="agrid">
+
+      <div class="about-text reveal">
+        <p>Hey! I'm <strong>Suyash</strong>, a full-stack developer who enjoys building things that actually work in the real world.</p>
+        <p>I spend most of my time working on <strong>backend systems with Spring Boot</strong> and creating <strong>smooth, user-friendly web experiences</strong>. I like turning ideas into real products — not just projects that sit in a folder.</p>
+        <p>I'm always learning, experimenting, and improving. When I'm not building, I’m exploring new tech, sharpening my problem-solving skills, or working on ideas I actually want to use.</p>
+        <div class="tl">
+          <div class="tli">
+         
+      </div>
+
+      <div class="aside reveal">
+
+        <div class="scard">
+          <div class="sct">Availability</div>
+          <div class="avrow">
+            <div class="avdot"></div>
+            <span style="font-weight:700;font-size:.84rem">Open to new projects</span>
+          </div>
+          <p style="font-size:.71rem;color:var(--text-muted);margin-top:8px;line-height:1.7">
+            Available for freelance, contract &amp; full-time. Usually reply within 24h.
+          </p>
+        </div>
+
+        <div class="scard">
+          <div class="sct">Language proficiency</div>
+          <div class="llist">
+            <div class="li"><div class="litop"><span class="liname">JavaScript</span><span class="lipct">70%</span></div><div class="lbar"><div class="lf lp" style="width:70%"></div></div></div>
+            <div class="li"><div class="litop"><span class="liname">JAVA</span><span class="lipct">73%</span></div><div class="lbar"><div class="lf lb" style="width:73%"></div></div></div>
+            <div class="li"><div class="litop"><span class="liname">Spring</span><span class="lipct">20%</span></div><div class="lbar"><div class="lf ld" style="width:20%"></div></div></div>
+ 
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="slabel reveal">Get in touch</div>
+    <h2 class="reveal" style="transition-delay:.08s">Let's build something <span>great together</span></h2>
+
+    <div class="cgrid">
+
+      <div class="cinfo reveal" style="transition-delay:.1s">
+        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=suyashmaurya790@gmail.com" target="_blank" class="cicrd">
+           <div class="ciico">✉️</div>
+          <div>
+            <div class="cilabel">Email</div>
+            <div class="cival">suyashmaurya790@gmail.com</div>
+          </div>
+        </a>
+        <a href="https://www.linkedin.com/in/suyash-maurya-10336b378/" class="cicrd">
+          <div class="ciico">💼</div>
+          <div><div class="cilabel">LinkedIn</div><div class="cival">linkedin.com/in/suyash-maurya</div></div>
+        </a>
+        <a href="https://github.com/suyash-jpg" class="cicrd">
+          <div class="ciico">🐙</div>
+          <div><div class="cilabel">GitHub</div><div class="cival">github.com/suyash-jpg</div></div>
+        </a>
+        <a href="https://x.com/isuyash16" class="cicrd">
+          <div class="ciico">𝕏</div>
+          <div><div class="cilabel">Twitter / X</div><div class="cival">@suyash</div></div>
+        </a>
+        <div class="cicrd" style="cursor:default">
+          <div class="ciico">📍</div>
+          <div><div class="cilabel">Location</div><div class="cival">KANPUR· Remote-friendly</div></div>
+        </div>
+      </div>
+
+      <div class="cform reveal" >
+        <div class="cft">Send a message</div>
+        <div class="cfs">Have a project in mind? I'd love to hear about it. I usually reply within one business day.</div>
+        <div class="frow">
+          <div class="fg"><label>Name</label><input type="text" placeholder="Your name"></div>
+          <div class="fg"><label>Email</label><input type="email" placeholder="you@company.com"></div>
+        </div>
+        <div class="fg"><label>Subject</label><input type="text" placeholder="What's this about?"></div>
+        <div class="fg"><label>Message</label><textarea placeholder="Tell me about your project..."></textarea></div>
+        <button class="btn-glow" id="sendBtn">Send message </button>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="fi">
+    <span class="fcopy">© 2026 Suyash — Crafted with obsession </span>
+    <div class="fsoc">
+      <a href="https://github.com/suyash-jpg" class="sbtn" title="GitHub">🐙</a>
+      <a href="https://x.com/isuyash16" class="sbtn" title="Twitter">𝕏</a>
+      <a href="https://www.linkedin.com/in/suyash-maurya-10336b378/" class="sbtn" title="LinkedIn" style="font-size:.65rem;font-weight:700">in</a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+<script>
+  (function(){
+    emailjs.init("BMVAhg7MOb2hbdvXa");
+  })();
+</script>
+</body>
+</html>
